@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "private/index.html"
+    },
+    "api/feedback.js": {
+      "includeFiles": "private/index.html"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/index"
+    }
+  ],
+  "outputDirectory": "public",
+  "buildCommand": "mkdir -p public",
+  "framework": null
+}
